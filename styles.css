@@ -310,7 +310,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(12, 12, 14, 0.6) 0%, rgba(12, 12, 14, 0.22) 26%, rgba(12, 12, 14, 0.02) 48%, rgba(12, 12, 14, 0.34) 78%, rgba(12, 12, 14, 0.72) 100%),
+    linear-gradient(180deg, rgba(12, 12, 14, 0.62) 0%, rgba(12, 12, 14, 0.3) 26%, rgba(12, 12, 14, 0.1) 48%, rgba(12, 12, 14, 0.34) 78%, rgba(12, 12, 14, 0.72) 100%),
     linear-gradient(90deg, rgba(12, 12, 14, 0.34) 0%, rgba(12, 12, 14, 0) 38%, rgba(12, 12, 14, 0) 62%, rgba(12, 12, 14, 0.26) 100%);
 }
 
