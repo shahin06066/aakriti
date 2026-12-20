@@ -133,6 +133,50 @@
     renderTestimonial(tstIndex);
   });
 
+  /* ---------- hero parallax ---------- */
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const heroBg = document.querySelector(".hero-bg");
+
+  if (heroBg && !reduceMotion) {
+    let ticking = false;
+    const applyParallax = () => {
+      const y = Math.min(window.scrollY * 0.2, 56);
+      heroBg.style.transform = `translateY(${y}px) scale(1.04)`;
+      ticking = false;
+    };
+    window.addEventListener(
+      "scroll",
+      () => {
+        if (!ticking) {
+          ticking = true;
+          requestAnimationFrame(applyParallax);
+        }
+      },
+      { passive: true }
+    );
+  }
+
+  /* ---------- animated stat counters ---------- */
+  document.querySelectorAll("[data-count]").forEach((el) => {
+    const target = parseInt(el.getAttribute("data-count"), 10);
+    const suffix = el.getAttribute("data-suffix") || "";
+    if (isNaN(target)) return;
+    if (reduceMotion) {
+      el.textContent = target + suffix;
+      return;
+    }
+    const duration = 1300;
+    const delay = 450;
+    const t0 = performance.now() + delay;
+    const step = (now) => {
+      const t = Math.min(Math.max((now - t0) / duration, 0), 1);
+      const eased = 1 - Math.pow(1 - t, 3);
+      el.textContent = Math.round(target * eased) + suffix;
+      if (t < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  });
+
   /* ---------- footer year ---------- */
   document.getElementById("year").textContent = String(new Date().getFullYear());
 })();

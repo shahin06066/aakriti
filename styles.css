@@ -4,15 +4,15 @@
    ============================================================ */
 
 :root {
-  --bg: #0a0a0b;
-  --bg-soft: #0e0e10;
-  --card: #141416;
-  --card-2: #17171a;
+  --bg: #131315;
+  --bg-soft: #171719;
+  --card: #1d1d21;
+  --card-2: #212126;
   --line: rgba(255, 255, 255, 0.08);
   --line-strong: rgba(255, 255, 255, 0.16);
   --text: #f4f3f1;
   --muted: #a3a19c;
-  --muted-2: #7d7b76;
+  --muted-2: #8d8b84;
   --gold: #c9a96a;
   --radius: 18px;
   --radius-lg: 24px;
@@ -179,7 +179,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 
 .site-header.scrolled {
-  background: rgba(10, 10, 11, 0.82);
+  background: rgba(20, 20, 23, 0.85);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom-color: var(--line);
@@ -300,17 +300,18 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 .hero-bg {
   position: absolute;
-  inset: 0;
-  background: #101014 url("images/hero.jpg") center 58% / cover no-repeat;
-  transform: scale(1.02);
+  inset: -7% 0;
+  background: #16161a url("images/hero.jpg") center 58% / cover no-repeat;
+  transform: scale(1.04);
+  will-change: transform;
 }
 
 .hero-shade {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(8, 8, 10, 0.82) 0%, rgba(8, 8, 10, 0.38) 26%, rgba(8, 8, 10, 0.08) 48%, rgba(8, 8, 10, 0.55) 78%, rgba(8, 8, 10, 0.9) 100%),
-    linear-gradient(90deg, rgba(8, 8, 10, 0.55) 0%, rgba(8, 8, 10, 0) 38%, rgba(8, 8, 10, 0) 62%, rgba(8, 8, 10, 0.45) 100%);
+    linear-gradient(180deg, rgba(10, 10, 12, 0.7) 0%, rgba(10, 10, 12, 0.3) 26%, rgba(10, 10, 12, 0.05) 48%, rgba(10, 10, 12, 0.42) 78%, rgba(10, 10, 12, 0.8) 100%),
+    linear-gradient(90deg, rgba(10, 10, 12, 0.42) 0%, rgba(10, 10, 12, 0) 38%, rgba(10, 10, 12, 0) 62%, rgba(10, 10, 12, 0.32) 100%);
 }
 
 .hero-inner {
@@ -361,7 +362,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 
 .stat-card {
-  background: rgba(18, 18, 21, 0.58);
+  background: rgba(28, 28, 33, 0.6);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid rgba(255, 255, 255, 0.13);
@@ -371,7 +372,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 
 .stat-card:hover {
-  background: rgba(24, 24, 28, 0.72);
+  background: rgba(36, 36, 42, 0.75);
   border-color: rgba(255, 255, 255, 0.24);
 }
 
@@ -432,7 +433,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   border: 1px solid rgba(255, 255, 255, 0.28);
   border-radius: 999px;
   padding: 8px 18px;
-  background: rgba(10, 10, 12, 0.35);
+  background: rgba(20, 20, 23, 0.45);
   backdrop-filter: blur(6px);
 }
 
@@ -503,7 +504,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   position: absolute;
   left: -30px;
   bottom: 34px;
-  background: rgba(16, 16, 18, 0.86);
+  background: rgba(28, 28, 32, 0.9);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid rgba(255, 255, 255, 0.14);
@@ -568,7 +569,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   position: relative;
   display: flex;
   flex-direction: column;
-  background: linear-gradient(180deg, #16161a 0%, #121215 100%);
+  background: linear-gradient(180deg, #1e1e24 0%, #18181d 100%);
   border: 1px solid var(--line);
   border-radius: 16px;
   padding: 20px 15px 16px;
@@ -579,7 +580,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .service-card:hover {
   transform: translateY(-5px);
   border-color: rgba(201, 169, 106, 0.45);
-  background: linear-gradient(180deg, #1a1a1f 0%, #141418 100%);
+  background: linear-gradient(180deg, #26262d 0%, #1d1d23 100%);
 }
 
 .service-ico {
@@ -773,7 +774,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 .testimonial-card {
   position: relative;
-  background: linear-gradient(180deg, #151518 0%, #111114 100%);
+  background: linear-gradient(180deg, #1d1d22 0%, #17171b 100%);
   border: 1px solid var(--line);
   border-radius: 22px;
   padding: 34px 38px 30px;
@@ -864,7 +865,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   width: 46px;
   height: 46px;
   border-radius: 50%;
-  background: #17171a;
+  background: #212126;
   border: 1px solid var(--line-strong);
   color: #e6e3dd;
   display: flex;
@@ -898,7 +899,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   align-items: center;
   background:
     radial-gradient(900px 380px at 8% 0%, rgba(201, 169, 106, 0.07), transparent 60%),
-    linear-gradient(180deg, #141417 0%, #101013 100%);
+    linear-gradient(180deg, #1b1b20 0%, #151519 100%);
   border: 1px solid var(--line);
   border-radius: 26px;
   padding: 52px 54px;
@@ -1082,7 +1083,7 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
     top: var(--header-h);
     left: 14px;
     right: 14px;
-    background: #0d0d0f;
+    background: #17171a;
     border: 1px solid var(--line-strong);
     border-radius: 18px;
     padding: 12px;
@@ -1153,7 +1154,7 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
   .hero-bg { background-position: center 62%; }
 
   .hero-shade {
-    background: linear-gradient(180deg, rgba(8, 8, 10, 0.85) 0%, rgba(8, 8, 10, 0.4) 30%, rgba(8, 8, 10, 0.55) 65%, rgba(8, 8, 10, 0.92) 100%);
+    background: linear-gradient(180deg, rgba(10, 10, 12, 0.72) 0%, rgba(10, 10, 12, 0.32) 30%, rgba(10, 10, 12, 0.45) 65%, rgba(10, 10, 12, 0.85) 100%);
   }
 
   .feature-row { grid-template-columns: 1fr; gap: 24px; }
@@ -1212,4 +1213,79 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
 @media (max-width: 430px) {
   .service-cards { grid-template-columns: 1fr; }
   .service-card { min-height: 0; }
+}
+
+
+/* ============================================================
+   MOTION — entrance choreography, staggers, parallax
+   ============================================================ */
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(26px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes wordmarkIn {
+  from { opacity: 0; transform: translateY(34px) scaleX(1.05); }
+  to { opacity: 1; transform: translateY(0) scaleX(1.05); }
+}
+@keyframes headerIn {
+  from { opacity: 0; transform: translateY(-18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* header + hero entrance (on load) */
+.site-header { animation: headerIn 0.75s cubic-bezier(0.22, 1, 0.36, 1) backwards 0.1s; }
+.hero-wordmark { animation: wordmarkIn 1.05s cubic-bezier(0.22, 1, 0.36, 1) backwards 0.05s; }
+.hero-sub { animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) backwards 0.4s; }
+.hero-lead { animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) backwards 0.6s; }
+.hero-cta { animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) backwards 0.75s; }
+.hero-stats .stat-card { animation: fadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+.hero-stats .stat-card:nth-child(1) { animation-delay: 0.55s; }
+.hero-stats .stat-card:nth-child(2) { animation-delay: 0.68s; }
+.hero-stats .stat-card:nth-child(3) { animation-delay: 0.81s; }
+
+/* staggered grids when scrolled into view */
+.service-cards.in .service-card { animation: fadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+.service-cards.in .service-card:nth-child(1) { animation-delay: 0.05s; }
+.service-cards.in .service-card:nth-child(2) { animation-delay: 0.13s; }
+.service-cards.in .service-card:nth-child(3) { animation-delay: 0.21s; }
+.service-cards.in .service-card:nth-child(4) { animation-delay: 0.29s; }
+.service-cards.in .service-card:nth-child(5) { animation-delay: 0.37s; }
+.service-cards.in .service-card:nth-child(6) { animation-delay: 0.45s; }
+
+.project-grid.in .project-card { animation: fadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+.project-grid.in .project-card:nth-child(1) { animation-delay: 0.05s; }
+.project-grid.in .project-card:nth-child(2) { animation-delay: 0.15s; }
+.project-grid.in .project-card:nth-child(3) { animation-delay: 0.25s; }
+.project-grid.in .project-card:nth-child(4) { animation-delay: 0.35s; }
+
+.about-copy.in .feature { animation: fadeUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+.about-copy.in .feature:nth-child(1) { animation-delay: 0.15s; }
+.about-copy.in .feature:nth-child(2) { animation-delay: 0.3s; }
+.about-copy.in .feature:nth-child(3) { animation-delay: 0.45s; }
+
+/* featured image hover */
+.featured-media img { transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1); }
+.featured-media:hover img { transform: scale(1.035); }
+
+/* respect reduced-motion users */
+@media (prefers-reduced-motion: reduce) {
+  .site-header,
+  .hero-sub,
+  .hero-lead,
+  .hero-cta,
+  .hero-stats .stat-card,
+  .service-cards.in .service-card,
+  .project-grid.in .project-card,
+  .about-copy.in .feature {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .hero-wordmark {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: scaleX(1.05) !important;
+  }
+  .featured-media img { transition: none; }
 }
