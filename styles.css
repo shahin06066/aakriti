@@ -4,15 +4,15 @@
    ============================================================ */
 
 :root {
-  --bg: #131315;
-  --bg-soft: #171719;
-  --card: #1d1d21;
-  --card-2: #212126;
-  --line: rgba(255, 255, 255, 0.08);
-  --line-strong: rgba(255, 255, 255, 0.16);
+  --bg: #25252a;
+  --bg-soft: #2b2b31;
+  --card: #33333a;
+  --card-2: #38383f;
+  --line: rgba(255, 255, 255, 0.12);
+  --line-strong: rgba(255, 255, 255, 0.22);
   --text: #f4f3f1;
-  --muted: #a3a19c;
-  --muted-2: #8d8b84;
+  --muted: #b5b3ad;
+  --muted-2: #9c9a93;
   --gold: #c9a96a;
   --radius: 18px;
   --radius-lg: 24px;
@@ -59,7 +59,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   font-weight: 600;
   letter-spacing: 0.3em;
   text-transform: uppercase;
-  color: #b9b5ad;
+  color: #c9c6bf;
   margin-bottom: 20px;
 }
 
@@ -179,7 +179,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 
 .site-header.scrolled {
-  background: rgba(20, 20, 23, 0.85);
+  background: rgba(37, 37, 42, 0.88);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom-color: var(--line);
@@ -301,7 +301,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .hero-bg {
   position: absolute;
   inset: -7% 0;
-  background: #16161a url("images/hero.jpg") center 58% / cover no-repeat;
+  background: #25252a url("images/hero.jpg") center 58% / cover no-repeat;
   transform: scale(1.04);
   will-change: transform;
 }
@@ -310,8 +310,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(10, 10, 12, 0.7) 0%, rgba(10, 10, 12, 0.3) 26%, rgba(10, 10, 12, 0.05) 48%, rgba(10, 10, 12, 0.42) 78%, rgba(10, 10, 12, 0.8) 100%),
-    linear-gradient(90deg, rgba(10, 10, 12, 0.42) 0%, rgba(10, 10, 12, 0) 38%, rgba(10, 10, 12, 0) 62%, rgba(10, 10, 12, 0.32) 100%);
+    linear-gradient(180deg, rgba(12, 12, 14, 0.6) 0%, rgba(12, 12, 14, 0.22) 26%, rgba(12, 12, 14, 0.02) 48%, rgba(12, 12, 14, 0.34) 78%, rgba(12, 12, 14, 0.72) 100%),
+    linear-gradient(90deg, rgba(12, 12, 14, 0.34) 0%, rgba(12, 12, 14, 0) 38%, rgba(12, 12, 14, 0) 62%, rgba(12, 12, 14, 0.26) 100%);
 }
 
 .hero-inner {
@@ -362,7 +362,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 
 .stat-card {
-  background: rgba(28, 28, 33, 0.6);
+  background: rgba(48, 48, 56, 0.62);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid rgba(255, 255, 255, 0.13);
@@ -372,7 +372,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 
 .stat-card:hover {
-  background: rgba(36, 36, 42, 0.75);
+  background: rgba(58, 58, 67, 0.8);
   border-color: rgba(255, 255, 255, 0.24);
 }
 
@@ -433,7 +433,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   border: 1px solid rgba(255, 255, 255, 0.28);
   border-radius: 999px;
   padding: 8px 18px;
-  background: rgba(20, 20, 23, 0.45);
+  background: rgba(42, 42, 48, 0.5);
   backdrop-filter: blur(6px);
 }
 
@@ -504,7 +504,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   position: absolute;
   left: -30px;
   bottom: 34px;
-  background: rgba(28, 28, 32, 0.9);
+  background: rgba(48, 48, 55, 0.92);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid rgba(255, 255, 255, 0.14);
@@ -544,7 +544,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 .services {
   background: var(--bg-soft);
-  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
   border-bottom: 1px solid rgba(255, 255, 255, 0.05);
 }
 
@@ -569,7 +569,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   position: relative;
   display: flex;
   flex-direction: column;
-  background: linear-gradient(180deg, #1e1e24 0%, #18181d 100%);
+  background: linear-gradient(180deg, #34343c 0%, #2b2b32 100%);
   border: 1px solid var(--line);
   border-radius: 16px;
   padding: 20px 15px 16px;
@@ -580,7 +580,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .service-card:hover {
   transform: translateY(-5px);
   border-color: rgba(201, 169, 106, 0.45);
-  background: linear-gradient(180deg, #26262d 0%, #1d1d23 100%);
+  background: linear-gradient(180deg, #3e3e47 0%, #34343c 100%);
 }
 
 .service-ico {
@@ -706,7 +706,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 .featured {
   background: var(--bg-soft);
-  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
   border-bottom: 1px solid rgba(255, 255, 255, 0.05);
 }
 
@@ -774,7 +774,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 .testimonial-card {
   position: relative;
-  background: linear-gradient(180deg, #1d1d22 0%, #17171b 100%);
+  background: linear-gradient(180deg, #34343c 0%, #2b2b31 100%);
   border: 1px solid var(--line);
   border-radius: 22px;
   padding: 34px 38px 30px;
@@ -865,7 +865,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   width: 46px;
   height: 46px;
   border-radius: 50%;
-  background: #212126;
+  background: #38383f;
   border: 1px solid var(--line-strong);
   color: #e6e3dd;
   display: flex;
@@ -899,7 +899,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   align-items: center;
   background:
     radial-gradient(900px 380px at 8% 0%, rgba(201, 169, 106, 0.07), transparent 60%),
-    linear-gradient(180deg, #1b1b20 0%, #151519 100%);
+    linear-gradient(180deg, #2f2f36 0%, #26262c 100%);
   border: 1px solid var(--line);
   border-radius: 26px;
   padding: 52px 54px;
@@ -1083,7 +1083,7 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
     top: var(--header-h);
     left: 14px;
     right: 14px;
-    background: #17171a;
+    background: #25252a;
     border: 1px solid var(--line-strong);
     border-radius: 18px;
     padding: 12px;
@@ -1154,7 +1154,7 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
   .hero-bg { background-position: center 62%; }
 
   .hero-shade {
-    background: linear-gradient(180deg, rgba(10, 10, 12, 0.72) 0%, rgba(10, 10, 12, 0.32) 30%, rgba(10, 10, 12, 0.45) 65%, rgba(10, 10, 12, 0.85) 100%);
+    background: linear-gradient(180deg, rgba(12, 12, 14, 0.62) 0%, rgba(12, 12, 14, 0.24) 30%, rgba(12, 12, 14, 0.36) 65%, rgba(12, 12, 14, 0.78) 100%);
   }
 
   .feature-row { grid-template-columns: 1fr; gap: 24px; }
