@@ -4,15 +4,15 @@
    ============================================================ */
 
 :root {
-  --bg: #25252a;
-  --bg-soft: #2b2b31;
-  --card: #33333a;
-  --card-2: #38383f;
-  --line: rgba(255, 255, 255, 0.12);
-  --line-strong: rgba(255, 255, 255, 0.22);
-  --text: #f4f3f1;
-  --muted: #b5b3ad;
-  --muted-2: #9c9a93;
+  --bg: #f7f6f3;
+  --bg-soft: #efeeea;
+  --card: #ffffff;
+  --card-2: #f4f3f0;
+  --line: rgba(0, 0, 0, 0.09);
+  --line-strong: rgba(0, 0, 0, 0.17);
+  --text: #1a1a1c;
+  --muted: #5f5e5a;
+  --muted-2: #6b6a65;
   --gold: #c9a96a;
   --radius: 18px;
   --radius-lg: 24px;
@@ -59,7 +59,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   font-weight: 600;
   letter-spacing: 0.3em;
   text-transform: uppercase;
-  color: #c9c6bf;
+  color: #67625b;
   margin-bottom: 20px;
 }
 
@@ -69,7 +69,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   font-weight: 600;
   line-height: 1.18;
   letter-spacing: -0.015em;
-  color: #fbfaf8;
+  color: #17171a;
 }
 
 .section-lead {
@@ -113,17 +113,17 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .btn:hover .btn-ico { transform: translateX(3px); }
 
 .btn-light {
-  background: #f4f2ee;
-  color: #101010;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  background: #1b1b1d;
+  color: #f7f6f3;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
 }
 
-.btn-light .btn-ico { background: #101010; color: #f4f2ee; }
+.btn-light .btn-ico { background: #f7f6f3; color: #101010; }
 
-.btn-light:hover { background: #fff; box-shadow: 0 14px 34px rgba(0, 0, 0, 0.45); }
+.btn-light:hover { background: #000; box-shadow: 0 14px 34px rgba(0, 0, 0, 0.3); }
 
 .btn-ghost {
-  background: rgba(255, 255, 255, 0.03);
+  background: rgba(0, 0, 0, 0.03);
   border: 1px solid var(--line-strong);
   color: var(--text);
   padding: 9px 10px 9px 24px;
@@ -135,8 +135,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 
 .btn-ghost:hover {
-  background: rgba(255, 255, 255, 0.07);
-  border-color: rgba(255, 255, 255, 0.3);
+  background: rgba(0, 0, 0, 0.05);
+  border-color: rgba(0, 0, 0, 0.28);
 }
 
 .btn-sm { font-size: 12.5px; padding: 6px 7px 6px 18px; gap: 9px; }
@@ -151,17 +151,17 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   height: 38px;
   border-radius: 50%;
   border: 1px solid var(--line);
-  background: rgba(255, 255, 255, 0.04);
-  color: #ddd9d2;
+  background: rgba(0, 0, 0, 0.04);
+  color: #3d3c39;
   transition: background 0.25s ease, border-color 0.25s ease, color 0.25s ease;
 }
 
 .icon-btn svg { width: 16px; height: 16px; }
 
 .icon-btn:hover {
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.08);
   border-color: var(--line-strong);
-  color: #fff;
+  color: #101010;
 }
 
 /* ============================================================
@@ -175,11 +175,14 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   right: 0;
   z-index: 100;
   transition: background 0.35s ease, border-color 0.35s ease, backdrop-filter 0.35s ease;
-  border-bottom: 1px solid transparent;
+  background: rgba(250, 249, 247, 0.85);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
 }
 
 .site-header.scrolled {
-  background: rgba(37, 37, 42, 0.88);
+  background: rgba(252, 251, 249, 0.95);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom-color: var(--line);
@@ -218,7 +221,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   font-size: 17px;
   font-weight: 700;
   letter-spacing: 0.16em;
-  color: #f2efe9;
+  color: #1c1c1e;
 }
 
 .logo-text small {
@@ -241,17 +244,17 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   font-family: var(--font-display);
   font-size: 13px;
   font-weight: 500;
-  color: #cfcdc8;
+  color: #4b4a47;
   padding: 9px 15px;
   border-radius: 999px;
   transition: color 0.2s ease, background 0.2s ease;
 }
 
-.nav a:hover { color: #fff; background: rgba(255, 255, 255, 0.06); }
+.nav a:hover { color: #101010; background: rgba(0, 0, 0, 0.05); }
 
 .nav a.active {
-  background: #f4f2ee;
-  color: #101010;
+  background: #1b1b1d;
+  color: #f7f6f3;
   font-weight: 600;
 }
 
@@ -271,14 +274,14 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   height: 40px;
   border: 1px solid var(--line);
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(0, 0, 0, 0.04);
   padding: 0 11px;
 }
 
 .nav-toggle span {
   display: block;
   height: 1.6px;
-  background: #e8e6e1;
+  background: #2b2b2d;
   border-radius: 2px;
   transition: transform 0.3s ease, opacity 0.3s ease;
 }
@@ -301,7 +304,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .hero-bg {
   position: absolute;
   inset: -7% 0;
-  background: #25252a url("images/hero.jpg") center 58% / cover no-repeat;
+  background: #e8e7e3 url("images/hero.jpg") center 58% / cover no-repeat;
   transform: scale(1.04);
   will-change: transform;
 }
@@ -470,7 +473,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .feature-ico {
   width: 26px;
   height: 26px;
-  color: #e9e5dd;
+  color: #2a2a2c;
   margin-bottom: 14px;
 }
 
@@ -478,7 +481,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   font-family: var(--font-display);
   font-size: 14.5px;
   font-weight: 600;
-  color: #f2f0ec;
+  color: #1e1e20;
   margin-bottom: 7px;
 }
 
@@ -544,7 +547,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 .services {
   background: var(--bg-soft);
-  border-top: 1px solid rgba(255, 255, 255, 0.09);
+  border-top: 1px solid rgba(0, 0, 0, 0.07);
   border-bottom: 1px solid rgba(255, 255, 255, 0.05);
 }
 
@@ -569,7 +572,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   position: relative;
   display: flex;
   flex-direction: column;
-  background: linear-gradient(180deg, #34343c 0%, #2b2b32 100%);
+  background: linear-gradient(180deg, #ffffff 0%, #f6f5f2 100%);
   border: 1px solid var(--line);
   border-radius: 16px;
   padding: 20px 15px 16px;
@@ -580,13 +583,13 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .service-card:hover {
   transform: translateY(-5px);
   border-color: rgba(201, 169, 106, 0.45);
-  background: linear-gradient(180deg, #3e3e47 0%, #34343c 100%);
+  background: linear-gradient(180deg, #f4f3ef 0%, #edece8 100%);
 }
 
 .service-ico {
   width: 27px;
   height: 27px;
-  color: #e6e2da;
+  color: #2c2c2e;
   margin-bottom: 16px;
 }
 
@@ -595,7 +598,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   font-size: 13.5px;
   font-weight: 600;
   line-height: 1.35;
-  color: #f3f1ed;
+  color: #1e1e20;
   margin-bottom: 9px;
 }
 
@@ -614,7 +617,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   margin-top: auto;
   border: 1px solid var(--line-strong);
   border-radius: 50%;
-  color: #cfccc5;
+  color: #55544f;
   transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
 }
 
@@ -706,7 +709,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 .featured {
   background: var(--bg-soft);
-  border-top: 1px solid rgba(255, 255, 255, 0.09);
+  border-top: 1px solid rgba(0, 0, 0, 0.07);
   border-bottom: 1px solid rgba(255, 255, 255, 0.05);
 }
 
@@ -729,7 +732,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   align-items: center;
   gap: 12px;
   font-size: 13.5px;
-  color: #d5d2cc;
+  color: #403f3c;
 }
 
 .featured-meta svg {
@@ -774,7 +777,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 .testimonial-card {
   position: relative;
-  background: linear-gradient(180deg, #34343c 0%, #2b2b31 100%);
+  background: linear-gradient(180deg, #ffffff 0%, #f6f5f2 100%);
   border: 1px solid var(--line);
   border-radius: 22px;
   padding: 34px 38px 30px;
@@ -789,14 +792,14 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .quote-ico {
   width: 34px;
   height: 34px;
-  color: #efece6;
+  color: #232325;
   margin-bottom: 18px;
 }
 
 .testimonial-card blockquote {
   font-size: 15.5px;
   line-height: 1.85;
-  color: #dcd9d3;
+  color: #3b3a37;
   min-height: 116px;
 }
 
@@ -829,7 +832,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   color: var(--muted);
 }
 
-.tst-rating strong { color: #f0eee9; font-weight: 600; }
+.tst-rating strong { color: #1a1a1c; font-weight: 600; }
 
 .tst-person {
   display: flex;
@@ -850,7 +853,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   font-family: var(--font-display);
   font-size: 13.5px;
   font-weight: 600;
-  color: #f2f0ec;
+  color: #1e1e20;
 }
 
 .tst-person span {
@@ -865,9 +868,9 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   width: 46px;
   height: 46px;
   border-radius: 50%;
-  background: #38383f;
+  background: #ffffff;
   border: 1px solid var(--line-strong);
-  color: #e6e3dd;
+  color: #2a2a2c;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -878,9 +881,9 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .tst-btn svg { width: 17px; height: 17px; }
 
 .tst-btn:hover {
-  background: #f4f2ee;
-  color: #101010;
-  border-color: #f4f2ee;
+  background: #1b1b1d;
+  color: #f7f6f3;
+  border-color: #1b1b1d;
 }
 
 .tst-prev { left: 0; }
@@ -899,7 +902,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   align-items: center;
   background:
     radial-gradient(900px 380px at 8% 0%, rgba(201, 169, 106, 0.07), transparent 60%),
-    linear-gradient(180deg, #2f2f36 0%, #26262c 100%);
+    linear-gradient(180deg, #ffffff 0%, #f4f3f0 100%);
   border: 1px solid var(--line);
   border-radius: 26px;
   padding: 52px 54px;
@@ -932,7 +935,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   flex: none;
   border-radius: 50%;
   border: 1px solid var(--line-strong);
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(0, 0, 0, 0.04);
   color: var(--gold);
 }
 
@@ -944,7 +947,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   font-size: 13.5px;
   font-weight: 600;
   line-height: 1.5;
-  color: #f1efeb;
+  color: #1c1c1e;
 }
 
 .contact-txt small {
@@ -1029,8 +1032,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   height: 36px;
   border-radius: 50%;
   border: 1px solid var(--line);
-  background: rgba(255, 255, 255, 0.03);
-  color: #cbc8c2;
+  background: rgba(0, 0, 0, 0.03);
+  color: #4a4946;
   transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
 }
 
@@ -1083,7 +1086,7 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
     top: var(--header-h);
     left: 14px;
     right: 14px;
-    background: #25252a;
+    background: #f7f6f3;
     border: 1px solid var(--line-strong);
     border-radius: 18px;
     padding: 12px;
@@ -1091,7 +1094,7 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
   }
 
   .nav.open a { padding: 13px 16px; font-size: 14px; }
-  .nav.open a.active { background: rgba(255, 255, 255, 0.1); color: #fff; }
+  .nav.open a.active { background: rgba(0, 0, 0, 0.06); color: #101010; }
 
   .nav-toggle { display: flex; }
 
