@@ -1145,18 +1145,45 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
    REVEAL ANIMATIONS
    ============================================================ */
 
-/* elements animated by GSAP are pre-hidden only when JS is running (.js set inline in <head>) */
-.js .reveal { opacity: 0; }
+/* elements animated by GSAP are pre-hidden only when JS is running
+   (.js class set synchronously in <head>; removed if GSAP fails to load). */
+.js .site-header,
+.js .hero-kicker,
+.js .hero-wordmark,
+.js .hero-sub,
+.js .hero-tagline,
+.js .hero-desc,
+.js .hero-actions > *,
+.js .hero-stats,
+.js .scroll-cue,
+.js .reveal,
 .js .service-cards .service-card,
 .js .project-grid .project-card,
-.js .about-copy .feature { opacity: 0; }
+.js .about-copy .feature,
+.js .featured-meta li,
+.js .contact-item { opacity: 0; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  /* Show everything immediately; GSAP will skip animations */
+  .js .site-header,
+  .js .hero-kicker,
+  .js .hero-wordmark,
+  .js .hero-sub,
+  .js .hero-tagline,
+  .js .hero-desc,
+  .js .hero-actions > *,
+  .js .hero-stats,
+  .js .scroll-cue,
   .js .reveal,
   .js .service-cards .service-card,
   .js .project-grid .project-card,
-  .js .about-copy .feature { opacity: 1 !important; }
+  .js .about-copy .feature,
+  .js .featured-meta li,
+  .js .contact-item {
+    opacity: 1 !important;
+    transform: none !important;
+  }
 }
 
 /* ============================================================
@@ -1342,7 +1369,7 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
 
 /* respect reduced-motion users */
 @media (prefers-reduced-motion: reduce) {
-  .hero-wordmark { transform: scaleX(1.04) !important; }
+  .hero-wordmark { transform: scaleX(1.04) !important; opacity: 1 !important; }
   .scroll-cue-line::after { animation: none; }
   .featured-media img { transition: none; }
 }
