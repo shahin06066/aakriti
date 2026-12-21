@@ -1145,17 +1145,18 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
    REVEAL ANIMATIONS
    ============================================================ */
 
-.reveal {
-  opacity: 0;
-  transform: translateY(26px);
-  transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.reveal.in { opacity: 1; transform: translateY(0); }
+/* elements animated by GSAP are pre-hidden only when JS is running (.js set inline in <head>) */
+.js .reveal { opacity: 0; }
+.js .service-cards .service-card,
+.js .project-grid .project-card,
+.js .about-copy .feature { opacity: 0; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .reveal { opacity: 1; transform: none; transition: none; }
+  .js .reveal,
+  .js .service-cards .service-card,
+  .js .project-grid .project-card,
+  .js .about-copy .feature { opacity: 1 !important; }
 }
 
 /* ============================================================
@@ -1333,48 +1334,7 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
    MOTION — entrance choreography, staggers, parallax
    ============================================================ */
 
-@keyframes fadeUp {
-  from { opacity: 0; transform: translateY(26px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-@keyframes wordmarkIn {
-  from { opacity: 0; transform: translateY(34px) scaleX(1.05); }
-  to { opacity: 1; transform: translateY(0) scaleX(1.05); }
-}
-@keyframes headerIn {
-  from { opacity: 0; transform: translateY(-18px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-/* header + hero entrance (on load) */
-.site-header { animation: headerIn 0.75s cubic-bezier(0.22, 1, 0.36, 1) backwards 0.1s; }
-.hero-kicker { animation: fadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) backwards 0.3s; }
-.hero-wordmark { animation: wordmarkIn 1.05s cubic-bezier(0.22, 1, 0.36, 1) backwards 0.15s; }
-.hero-sub { animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) backwards 0.5s; }
-.hero-tagline { animation: fadeUp 0.85s cubic-bezier(0.22, 1, 0.36, 1) backwards 0.6s; }
-.hero-desc { animation: fadeUp 0.85s cubic-bezier(0.22, 1, 0.36, 1) backwards 0.7s; }
-.hero-actions { animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) backwards 0.82s; }
-.hero-stats { animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) backwards 0.95s; }
-
-/* staggered grids when scrolled into view */
-.service-cards.in .service-card { animation: fadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
-.service-cards.in .service-card:nth-child(1) { animation-delay: 0.05s; }
-.service-cards.in .service-card:nth-child(2) { animation-delay: 0.13s; }
-.service-cards.in .service-card:nth-child(3) { animation-delay: 0.21s; }
-.service-cards.in .service-card:nth-child(4) { animation-delay: 0.29s; }
-.service-cards.in .service-card:nth-child(5) { animation-delay: 0.37s; }
-.service-cards.in .service-card:nth-child(6) { animation-delay: 0.45s; }
-
-.project-grid.in .project-card { animation: fadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
-.project-grid.in .project-card:nth-child(1) { animation-delay: 0.05s; }
-.project-grid.in .project-card:nth-child(2) { animation-delay: 0.15s; }
-.project-grid.in .project-card:nth-child(3) { animation-delay: 0.25s; }
-.project-grid.in .project-card:nth-child(4) { animation-delay: 0.35s; }
-
-.about-copy.in .feature { animation: fadeUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
-.about-copy.in .feature:nth-child(1) { animation-delay: 0.15s; }
-.about-copy.in .feature:nth-child(2) { animation-delay: 0.3s; }
-.about-copy.in .feature:nth-child(3) { animation-delay: 0.45s; }
+/* entrance choreography + scroll staggers are handled by GSAP (script.js) */
 
 /* featured image hover */
 .featured-media img { transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1); }
@@ -1382,25 +1342,7 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
 
 /* respect reduced-motion users */
 @media (prefers-reduced-motion: reduce) {
-  .site-header,
-  .hero-kicker,
-  .hero-sub,
-  .hero-tagline,
-  .hero-desc,
-  .hero-actions,
-  .hero-stats,
-  .service-cards.in .service-card,
-  .project-grid.in .project-card,
-  .about-copy.in .feature {
-    animation: none !important;
-    opacity: 1 !important;
-    transform: none !important;
-  }
-  .hero-wordmark {
-    animation: none !important;
-    opacity: 1 !important;
-    transform: scaleX(1.04) !important;
-  }
+  .hero-wordmark { transform: scaleX(1.04) !important; }
   .scroll-cue-line::after { animation: none; }
   .featured-media img { transition: none; }
 }
