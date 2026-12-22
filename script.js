@@ -246,10 +246,12 @@
 
   // Services
   revealTo(".services-head", null, { duration: 0.7 });
+  revealTo(".service-cards", null, { duration: 0.7 });
   revealTo(".service-cards", ".service-card", { stagger: 0.1, duration: 0.8, start: "top 82%" });
 
   // Projects
   revealTo(".projects-head", null, { duration: 0.7 });
+  revealTo(".project-grid", null, { duration: 0.7 });
   revealTo(".project-grid", ".project-card", { stagger: 0.13, duration: 0.85, start: "top 82%" });
 
   // Featured project
